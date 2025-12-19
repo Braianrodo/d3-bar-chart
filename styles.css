@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+#container {
+  background: white;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  max-width: 1000px;
+}
+
+#title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+#chart {
+  display: flex;
+  justify-content: center;
+}
+
+svg {
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.bar {
+  fill: #4a90e2;
+  cursor: pointer;
+}
+
+.bar:hover {
+  fill: #2c5aa0;
+}
+
+#tooltip {
+  position: absolute;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  border-radius: 5px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+#tooltip.show {
+  opacity: 1;
+}
+
+.tick text {
+  font-size: 12px;
+  fill: #666;
+}
+
+.tick line {
+  stroke: #ccc;
+}
+
+.domain {
+  stroke: #666;
+}
